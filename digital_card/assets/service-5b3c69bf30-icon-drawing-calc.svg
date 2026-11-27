@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" role="img" aria-label="Калькулятор расчёта">
+  <circle cx="75" cy="75" r="75" fill="#f78322"/>
+  <rect x="45" y="34" width="60" height="82" rx="5" fill="none" stroke="#fff" stroke-width="7"/>
+  <rect x="56" y="45" width="38" height="18" rx="2" fill="none" stroke="#fff" stroke-width="5"/>
+  <path d="M58 77h9m16 0h9M58 92h9m16 0h9M58 107h9m16 0h9" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+</svg>

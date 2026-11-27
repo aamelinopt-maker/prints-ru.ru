@@ -1,0 +1,124 @@
+/* Business-card-specific layout, using the shared service spacing scale. */
+.business-card-page .card-hero-visual img { display: block; width: 100%; height: auto; object-fit: cover; }
+.business-card-page .drawing-hero .block-greetings-desc,
+.business-card-page .drawing-hero .drawing-facts { font-size: 17px; }
+.business-card-page .card-small { font-size: 16px; line-height: 1.45; }
+.business-card-page .card-calculator-layout { display: grid; grid-template-columns: minmax(0,1fr); gap: 24px; }
+.business-card-page .card-quote-form { margin-top: 0; }
+.business-card-page .card-order-subtitle { margin: var(--service-title-gap,32px) 0 var(--service-prose-gap,16px); color: #424f60; font-size: 23px; font-weight: 700; }
+.business-card-page .card-order-form { --service-field-gap: 12px; --service-label-gap: 6px; margin-top: 0; }
+.business-card-page #order > .drawing-title-wrap-left { padding-bottom: 44px; }
+.business-card-page .card-order-form label:not(.drawing-consent):not(.drawing-file-dropzone):not(.card-option-check) { line-height: 1.3; }
+.business-card-page #order-comment { min-height: 64px; }
+.business-card-page .card-order-form .drawing-form-grid > div { min-width: 0; margin: 0; }
+.business-card-page .card-order-form > .drawing-form-grid { margin-top: var(--service-grid-gap,24px); }
+.business-card-page .card-order-group { min-width: 0; padding: 0; border: 0; margin: 0; }
+.business-card-page .card-order-group + .card-order-group { margin-top: var(--service-grid-gap,24px); }
+.business-card-page .card-order-group > legend.card-order-subtitle { float: none; width: auto; padding: 0; margin: 0 0 var(--service-label-gap,6px); line-height: 1.3; }
+.business-card-page #card-contacts-group > .drawing-form-grid { margin-bottom: var(--service-grid-gap,24px); }
+.business-card-page #card-contacts-group > label.drawing-consent { margin: 0 !important; }
+.business-card-page #card-contacts-group > .drawing-form-footer { margin-top: var(--service-grid-gap,24px); }
+.business-card-page .card-dependent-field { margin-top: var(--service-prose-gap,16px); }
+.business-card-page .card-finishing-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: end; gap: var(--service-grid-gap,24px); }
+.business-card-page .card-rounding-field { display: flex; align-items: center; min-height: 45px; }
+.business-card-page .card-rounding-field label.card-option-check { margin-top: 0 !important; }
+.business-card-page .card-artwork-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--service-grid-gap,24px); }
+.business-card-page .card-artwork-fields > div { display: flex; flex-direction: column; min-width: 0; }
+.business-card-page .card-artwork-file .drawing-file-picker { display: flex; flex: 1; }
+.business-card-page .card-artwork-file .drawing-file-dropzone { flex: 1; }
+.business-card-page .card-artwork-link input { flex: 1; }
+.business-card-page .card-artwork-fields .drawing-file-dropzone { padding-top: 10px; padding-bottom: 10px; }
+.business-card-page .card-artwork-fields .drawing-file-dropzone small { margin-top: 0; }
+.business-card-page :is(.card-artwork-fields,.card-finishing-fields,.card-conditional-fields) { row-gap: var(--service-field-gap,12px); }
+.business-card-page #card-order-form [hidden] { display: none !important; }
+.business-card-page .card-conditional-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--service-grid-gap,24px); }
+.business-card-page .card-conditional-fields:has(> [hidden]) { grid-template-columns: minmax(0,1fr); }
+.business-card-page .drawing-quote-form label.card-option-check { display: flex; align-items: flex-start; gap: 9px; margin: 0 !important; font-weight: 400; line-height: 1.35; }
+.business-card-page .card-quote-form label.card-option-check { margin-top: var(--service-label-gap,8px) !important; }
+.business-card-page .card-option-check input { flex: 0 0 auto; margin: 4px 0 0; accent-color: #f78322; }
+.business-card-page .card-file-list { display: grid; gap: var(--service-label-gap,8px); list-style: none; padding: 0; margin: var(--service-label-gap,8px) 0 0; }
+.business-card-page .card-file-list li { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--service-prose-gap,16px); }
+.business-card-page .card-file-list li > span { min-width: 0; overflow-wrap: anywhere; }
+.business-card-page .card-file-remove { flex: 0 0 auto; border: 0; padding: 0; background: transparent; color: #424f60; font: inherit; text-decoration: underline; cursor: pointer; }
+.business-card-page .card-artwork-file:has(input[aria-invalid="true"]) .drawing-file-dropzone { border-color: #a51d1d; }
+.business-card-page .drawing-file-picker:focus-within .drawing-file-dropzone { outline: 3px solid #424f60; outline-offset: 3px; }
+
+.business-card-page .card-order-form .drawing-contact-actions { margin: var(--service-grid-gap,24px) 0 0; }
+.business-card-page .offline-form-status { margin: 16px 0 0; color: #424f60; font-size: 16px; font-weight: 600; line-height: 1.4; }
+.business-card-page .card-field-error { display: block; margin-top: 6px; color: #a51d1d; font-size: 14px; }
+.business-card-page .card-field-error:empty, .business-card-page #file-status:empty, .business-card-page #order-status:empty { display: none; }
+.business-card-page .drawing-quote-form [aria-invalid="true"] { border-color: #a51d1d; }
+.business-card-page #file-status { margin: 8px 0 16px; }
+.business-card-page .card-tariff { margin-top: var(--service-grid-gap,24px); border: 1px solid #424f60; border-top-width: 2px; background: rgba(255,255,255,.9); }
+.business-card-page .card-tariff-header { padding: 12px 16px; }
+.business-card-page .card-tariff h3 { margin: 0; font-size: 20px; font-weight: 700; color: #424f60; }
+.business-card-page .card-tariff-body { padding: 0; }
+.business-card-page .card-tariff-tables { margin: 0; border: 0; }
+.business-card-page .card-tariff table { min-width: 1040px; font-size: 16px; }
+.business-card-page .card-tariff table tr > :first-child { width: 28%; }
+.business-card-page .card-tariff table th, .business-card-page .card-tariff table td { padding: 9px 12px; white-space: nowrap; }
+.business-card-page .card-tariff table tbody th { font-size: 16px; }
+.business-card-page .card-price-pick { border: 0; padding: 0; background: transparent; box-shadow: none; color: #d4660d; font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.business-card-page .card-material-grid { grid-auto-rows: 1fr; }
+.business-card-page .card-material { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.business-card-page .card-material-image img { display: block; width: 100%; height: auto; aspect-ratio: 1.25; object-fit: cover; }
+.business-card-page .card-material h3 { margin: 0; }
+.business-card-page .card-material .price { display: block; margin: 0; font-size: 18px; font-weight: 700; color: #424f60; }
+.business-card-page .card-two-column { grid-template-columns: repeat(2,minmax(0,1fr)); margin-bottom: var(--service-grid-gap,24px); }
+.business-card-page #delivery .card-two-column { grid-template-columns: minmax(0,1fr); }
+.business-card-page .card-two-column article { display: flex; flex-direction: column; gap: var(--service-prose-gap,16px); }
+.business-card-page .card-two-column h3, .business-card-page .card-two-column p { margin: 0; }
+.business-card-page .card-two-column article > a:last-child { margin-top: auto; font-weight: 700; }
+.business-card-page .card-specs { min-width: 0; font-size: 16px; }
+.business-card-page .card-specs tbody th { font-size: 17px; width: 40%; }
+.business-card-page .card-specs th, .business-card-page .card-specs td { padding: 12px; }
+.business-card-page .card-artwork-diagram { width: 100%; height: auto; margin-top: 24px; }
+.business-card-page .drawing-files-grid { grid-template-columns: minmax(0,1.6fr) minmax(0,1fr); }
+.business-card-page .card-files-main h3 { margin: 0 0 16px; font-size: 23px; font-weight: 700; color: #424f60; }
+.business-card-page .drawing-file-callout h3 { margin: 0 0 8px; font-size: 25px; font-weight: 600; line-height: 1.618; color: #424f60; }
+.business-card-page .drawing-file-callout p + p { margin-top: var(--service-prose-gap,16px); }
+.business-card-page .drawing-file-callout .drawing-contact-actions { justify-content: center; }
+.business-card-page .card-files-main p { font-size: 18px; line-height: 1.5; }
+.business-card-page .card-files-main .card-artwork-note { margin: 36px 0 26px; }
+.business-card-page .card-files-main .card-file-requirements { margin: 0; }
+.business-card-page .card-examples a { display: block; border: 5px solid #424f60; }
+.business-card-page .card-examples img { display: block; width: 100%; height: auto; aspect-ratio: 300/204; object-fit: cover; }
+.business-card-page .drawing-section { scroll-margin-top: 24px; }
+.business-card-page :focus-visible { outline: 3px solid #424f60; outline-offset: 3px; }
+.business-card-page { hyphens: none; }
+.business-card-page p,
+.business-card-page .block-greetings-desc { text-align: justify; text-align-last: left; text-justify: inter-word; }
+.business-card-page p.price,
+.business-card-page .drawing-quote-form p,
+.business-card-page .drawing-contact-details p,
+.business-card-page p.card-file-requirements,
+.business-card-page .drawing-steps p,
+.business-card-page .drawing-review-card p,
+.business-card-page p:has(> a[href^="tel:"]) { text-align: left; text-align-last: auto; }
+@media (max-width:992px) {
+ .business-card-page .drawing-files-grid { grid-template-columns: minmax(0,1fr); }
+ .business-card-page .card-calculator-layout { grid-template-columns: minmax(0,1fr); }
+}
+.dropdown-submenu .dropdown-menu { display: none; }
+.dropdown-submenu:hover > .dropdown-menu { display: block !important; }
+.wpcf7-response-output.offline-success,
+.wpcf7-response-output.offline-error { display: block; margin: 1em 0 0; padding: .8em 1em; border: 2px solid #dc3232; color: #a51d1d; }
+.wpcf7-response-output.offline-success { border-color: #46b450; color: #1f6c2a; }
+@media (max-width:680px) {
+ .business-card-page #order > .drawing-title-wrap-left { padding-bottom: 28px; }
+ .business-card-page .card-finishing-fields { grid-template-columns: minmax(0,1fr); }
+ .business-card-page .card-rounding-field { min-height: 0; }
+ .business-card-page .card-artwork-fields { grid-template-columns: minmax(0,1fr); }
+ .business-card-page .card-conditional-fields { grid-template-columns: minmax(0,1fr); }
+ .business-card-page .card-two-column { grid-template-columns: minmax(0,1fr); }
+ .business-card-page .drawing-contact-actions { align-items: stretch; }
+ .business-card-page .card-tariff h3 { font-size: 18px; }
+ .business-card-page .card-specs,
+ .business-card-page .card-specs tbody,
+ .business-card-page .card-specs tr { display: block; width: 100%; }
+ .business-card-page .card-specs tr + tr { border-top: 1px solid #d5dbe0; }
+ .business-card-page .card-specs tbody th,
+ .business-card-page .card-specs tbody td { display: block; box-sizing: border-box; width: 100%; border: 0; background: transparent; text-align: left; white-space: normal; overflow-wrap: break-word; }
+ .business-card-page .card-specs tbody th { padding-bottom: 0; }
+ .business-card-page .card-specs tbody td { padding-top: 4px; }
+}
